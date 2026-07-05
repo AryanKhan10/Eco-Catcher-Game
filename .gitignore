@@ -1,0 +1,18 @@
+# This tells Git to ignore all of Unity's junk files!
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Ignore Visual Studio project files
+*.csproj
+*.sln
+.vs/
+.vscode/
+
+# Ignore Builds
+*.apk
+*.exe
